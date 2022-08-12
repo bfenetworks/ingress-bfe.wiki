@@ -11,6 +11,7 @@ K8s 环境下在BFE-Ingress处理请求的过程中，根据用户的配置将�
 - [Issue](https://github.com/bfenetworks/ingress-bfe/issues/53)
 - [需求分析](https://github.com/bfenetworks/ingress-bfe/issues/53#issuecomment-1168283041)
 - [方案设计](https://github.com/bfenetworks/ingress-bfe/issues/53#issuecomment-1168283261)
+- [实现](https://github.com/bfenetworks/ingress-bfe/pull/72)
 - 测试
   - [设计](https://github.com/bfenetworks/ingress-bfe/issues/53#issuecomment-1184611053)
   - [报告](https://bfenetworks.github.io/ingress-bfe/e2e-test/features/redirect.html)
