@@ -4,7 +4,7 @@
 
 # 历次项目详情
 
-## 题目：BFE-Ingress 请求重定向
+## 题目：BFE-Ingress 请求重定向 [![李楠]][loheagn] ![完成][]
 
 K8s 环境下在BFE-Ingress处理请求的过程中，根据用户的配置将满足特定条件的请求做重定向处理，即不将请求转发给后端服务，而直接以指定状态码加重定向URL的形式对请求进行响应。
 
@@ -16,3 +16,8 @@ K8s 环境下在BFE-Ingress处理请求的过程中，根据用户的配置将�
   - [设计](https://github.com/bfenetworks/ingress-bfe/issues/53#issuecomment-1184611053)
   - [报告](https://bfenetworks.github.io/ingress-bfe/e2e-test/features/redirect.html)
 - [总结](https://github.com/bfenetworks/ingress-bfe/discussions/74)
+
+
+[李楠]: https://img.shields.io/badge/中选者-李楠-blue
+[loheagn]: https://github.com/loheagn
+[完成]: https://img.shields.io/badge/状态-完成-brightgreen
