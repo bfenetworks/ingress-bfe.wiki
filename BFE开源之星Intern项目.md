@@ -1,1 +1,15 @@
-- [2022年BFE开源之星Intern项目进展](https://github.com/bfenetworks/bfe/wiki/2022%E5%B9%B4BFE%E5%BC%80%E6%BA%90%E4%B9%8B%E6%98%9FIntern%E9%A1%B9%E7%9B%AE%E8%BF%9B%E5%B1%95)
+# 项目信息
+- [第一期招募信息](https://github.com/bfenetworks/bfe/wiki/BFE%E5%BC%80%E6%BA%90%E4%B9%8B%E6%98%9FIntern%E6%8B%9B%E5%8B%9F)
+- [第一期项目进展](https://github.com/bfenetworks/bfe/wiki/2022%E5%B9%B4BFE%E5%BC%80%E6%BA%90%E4%B9%8B%E6%98%9FIntern%E9%A1%B9%E7%9B%AE%E8%BF%9B%E5%B1%95)
+
+# 历次项目详情
+
+## 题目：BFE-Ingress 请求重定向
+
+K8s 环境下在BFE-Ingress处理请求的过程中，根据用户的配置将满足特定条件的请求做重定向处理，即不将请求转发给后端服务，而直接以指定状态码加重定向URL的形式对请求进行响应。
+
+- [Issue](https://github.com/bfenetworks/ingress-bfe/issues/53)
+- [需求分析](https://github.com/bfenetworks/ingress-bfe/issues/53#issuecomment-1168283041)
+- [方案设计](https://github.com/bfenetworks/ingress-bfe/issues/53#issuecomment-1168283261)
+- [测试设计](https://github.com/bfenetworks/ingress-bfe/issues/53#issuecomment-1184611053)
+- [总结](https://github.com/bfenetworks/ingress-bfe/discussions/74)
